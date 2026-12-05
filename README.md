@@ -7,7 +7,7 @@ and see how it bends, shakes, heats up, falls, moves or catches the wind.
 > testing, certified software or review by a qualified engineer. Independent verification is
 > required for safety-critical parts.
 
-![Simulation](pictures/fusion-style-light.png)
+![Simulation](pictures/design-light.png)
 
 ## Download
 
@@ -25,6 +25,16 @@ No internet connection is needed to use it.
 3. Make an account with your name, email and a password. It stays on your own Mac; nothing is
    sent anywhere. Save the **recovery code** it shows you: it resets a forgotten password.
 4. Follow the short tutorial.
+
+## What's new in 1.1
+
+- New look: light and dark themes with a blue accent, a top bar with projects, save, undo and redo, and tool groups that open as menus.
+- Show or hide each part with the eye in the browser.
+- Forgot password: a recovery code at sign-up resets it.
+- Fixed two crashes when choosing from the details panel.
+- A bigger push now shows a bigger bend, and old results say when they are out of date.
+
+![Dark theme](pictures/design-dark.png)
 
 ## What it can study
 
